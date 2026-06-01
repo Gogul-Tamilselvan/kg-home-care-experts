@@ -2,7 +2,7 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { Send, MessageCircle } from "lucide-react";
-import { brands, services, site } from "@/config/site";
+import { brands, site } from "@/config/site";
 import { waHref } from "@/lib/links";
 import { toast } from "sonner";
 
