@@ -85,11 +85,7 @@ export function BookingForm() {
                 rows={3}
                 placeholder="e.g. Front-load machine not spinning, makes loud noise…"
                 className={`${inputCls} resize-none`}
-                list="service-suggestions"
               />
-              <datalist id="service-suggestions">
-                {services.map((s) => <option key={s.title} value={s.title} />)}
-              </datalist>
             </Field>
 
             <div className="flex flex-wrap items-center gap-3 pt-2">
